@@ -46,6 +46,7 @@ const translations: Record<Lang, Record<string, string>> = {
     modal_links: "Enlaces",
     modal_repo: "Repositorio",
     modal_live: "Demo en vivo",
+    modal_production: "Sitio en producción",
     modal_internal: "Proyecto interno",
 
     stack_heading: "Stack tecnológico",
@@ -100,6 +101,7 @@ const translations: Record<Lang, Record<string, string>> = {
     modal_links: "Links",
     modal_repo: "Repository",
     modal_live: "Live demo",
+    modal_production: "Live site",
     modal_internal: "Internal project",
 
     stack_heading: "Tech Stack",

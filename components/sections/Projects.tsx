@@ -87,7 +87,7 @@ export default function Projects() {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Live demo"
+                  aria-label={t(project.category === "freelance" ? "modal_production" : "modal_live")}
                   onClick={(e) => e.stopPropagation()}
                   className="text-slate-400 dark:text-slate-500 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
                 >

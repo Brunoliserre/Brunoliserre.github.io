@@ -278,7 +278,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                             className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
                           >
                             <ExternalLink size={14} />
-                            {t("modal_live")}
+                            {t(project.category === "freelance" ? "modal_production" : "modal_live")}
                           </a>
                         )}
                         {isInternal && (
