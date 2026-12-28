@@ -134,7 +134,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                         src={images[currentImage]}
                         alt={`${project.title} ${t("modal_internal")} ${currentImage + 1}`}
                         fill
-                        className="object-cover"
+                        className="object-contain"
                         sizes="(max-width: 672px) 100vw, 672px"
                       />
                     </motion.div>
