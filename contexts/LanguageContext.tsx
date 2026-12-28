@@ -37,8 +37,11 @@ const translations: Record<Lang, Record<string, string>> = {
     projects_heading: "Proyectos",
     projects_view_details: "Ver detalles",
     projects_screenshots: "capturas",
+    projects_group_freelance: "Trabajo freelance",
+    projects_group_academic: "Proyectos académicos",
 
     modal_features: "Características",
+    modal_video: "Video de la demo",
     modal_stack: "Stack",
     modal_links: "Enlaces",
     modal_repo: "Repositorio",
@@ -88,8 +91,11 @@ const translations: Record<Lang, Record<string, string>> = {
     projects_heading: "Projects",
     projects_view_details: "View details",
     projects_screenshots: "screenshots",
+    projects_group_freelance: "Freelance work",
+    projects_group_academic: "Academic projects",
 
     modal_features: "Features",
+    modal_video: "Demo video",
     modal_stack: "Stack",
     modal_links: "Links",
     modal_repo: "Repository",

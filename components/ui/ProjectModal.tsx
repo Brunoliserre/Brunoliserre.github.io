@@ -194,6 +194,24 @@ export default function ProjectModal({ project, onClose }: Props) {
                   {project.description[lang]}
                 </p>
 
+                {project.youtubeId && (
+                  <div className="mb-7">
+                    <p className="text-[10px] font-mono text-slate-400 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
+                      {t("modal_video")}
+                    </p>
+                    <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800/80">
+                      <iframe
+                        src={`https://www.youtube-nocookie.com/embed/${project.youtubeId}`}
+                        title={`${project.title} — ${t("modal_video")}`}
+                        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                        allowFullScreen
+                        loading="lazy"
+                        className="absolute inset-0 w-full h-full"
+                      />
+                    </div>
+                  </div>
+                )}
+
                 <div className="grid sm:grid-cols-[1fr_180px] gap-8">
                   {/* Features */}
                   {features.length > 0 && (
