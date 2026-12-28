@@ -35,6 +35,7 @@ export const projects: Project[] = [
         "Gestión de membresías",
       ],
     },
+    images: ["/projects/gab/image.png"],
     liveUrl: "https://www.gab.com.ar",
   },
   {
