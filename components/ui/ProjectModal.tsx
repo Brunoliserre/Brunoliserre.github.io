@@ -110,7 +110,7 @@ export default function ProjectModal({ project, onClose }: Props) {
               {/* Close button */}
               <button
                 onClick={onClose}
-                className="absolute top-4 right-4 z-20 p-1.5 rounded-lg bg-slate-100/80 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+                className="absolute top-4 right-4 z-20 p-1.5 rounded-lg bg-slate-100/80 dark:bg-slate-800/80 text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
                 aria-label="Close modal"
               >
                 <X size={15} />
@@ -190,13 +190,13 @@ export default function ProjectModal({ project, onClose }: Props) {
                 <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1.5 pr-8">
                   {project.title}
                 </h3>
-                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-7">
+                <p className="text-slate-700 dark:text-slate-400 text-sm leading-relaxed mb-7">
                   {project.description[lang]}
                 </p>
 
                 {project.youtubeId && (
                   <div className="mb-7">
-                    <p className="text-[10px] font-mono text-slate-400 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
+                    <p className="text-[10px] font-mono text-slate-600 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
                       {t("modal_video")}
                     </p>
                     <div className="relative w-full aspect-video overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800/80">
@@ -216,7 +216,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                   {/* Features */}
                   {features.length > 0 && (
                     <div>
-                      <p className="text-[10px] font-mono text-slate-400 dark:text-slate-600 uppercase tracking-[0.18em] mb-4">
+                      <p className="text-[10px] font-mono text-slate-600 dark:text-slate-600 uppercase tracking-[0.18em] mb-4">
                         {t("modal_features")}
                       </p>
                       <ul className="space-y-2.5">
@@ -237,7 +237,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                   {/* Stack + links */}
                   <div className="space-y-6">
                     <div>
-                      <p className="text-[10px] font-mono text-slate-400 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
+                      <p className="text-[10px] font-mono text-slate-600 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
                         {t("modal_stack")}
                       </p>
                       <div className="flex flex-wrap gap-1.5">
@@ -255,7 +255,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                     </div>
 
                     <div>
-                      <p className="text-[10px] font-mono text-slate-400 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
+                      <p className="text-[10px] font-mono text-slate-600 dark:text-slate-600 uppercase tracking-[0.18em] mb-3">
                         {t("modal_links")}
                       </p>
                       <div className="flex flex-col gap-2.5">
@@ -264,7 +264,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                             href={project.repoUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
+                            className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors"
                           >
                             <Github size={14} />
                             {t("modal_repo")}
@@ -275,14 +275,14 @@ export default function ProjectModal({ project, onClose }: Props) {
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
+                            className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors"
                           >
                             <ExternalLink size={14} />
                             {t(project.category === "freelance" ? "modal_production" : "modal_live")}
                           </a>
                         )}
                         {isInternal && (
-                          <span className="flex items-center gap-2 text-xs text-slate-400 dark:text-slate-600">
+                          <span className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-600">
                             <Lock size={12} />
                             {t("modal_internal")}
                           </span>

@@ -17,8 +17,8 @@ export const projects: Project[] = [
     title: "GAB",
     category: "freelance",
     description: {
-      en: "Website and management system for the Grupo Argentino de Bioestadística, a nonprofit scientific association. Paid freelance project: I designed the architecture and the database and built it end to end.",
-      es: "Sitio web y sistema de gestión para el Grupo Argentino de Bioestadística, una asociación científica sin fines de lucro. Trabajo freelance: diseñé la arquitectura y la base de datos y lo desarrollé de punta a punta.",
+      en: "Website and management system for the Grupo Argentino de Bioestadística, a nonprofit scientific association. Paid freelance project, in production with about 100 users: I designed the architecture and the database and built it end to end.",
+      es: "Sitio web y sistema de gestión para el Grupo Argentino de Bioestadística, una asociación científica sin fines de lucro. Trabajo freelance, en producción con unos 100 usuarios: diseñé la arquitectura y la base de datos y lo desarrollé de punta a punta.",
     },
     tech: ["Next.js", "TypeScript", "React", "Supabase", "Tailwind CSS"],
     features: {
@@ -42,8 +42,8 @@ export const projects: Project[] = [
     title: "SAG",
     category: "freelance",
     description: {
-      en: "Management portal for the Sociedad Argentina de Genética. Paid freelance project: I built the entire portal. SAG's public website is a separate project and not my work.",
-      es: "Portal de gestión para la Sociedad Argentina de Genética. Trabajo freelance: desarrollé el portal completo. El sitio público de la SAG es un proyecto aparte y no lo hice yo.",
+      en: "Management portal for the Sociedad Argentina de Genética. Paid freelance project, in production with about 250 users: I built the entire portal. SAG's public website is a separate project and not my work.",
+      es: "Portal de gestión para la Sociedad Argentina de Genética. Trabajo freelance, en producción con unos 250 usuarios: desarrollé el portal completo. El sitio público de la SAG es un proyecto aparte y no lo hice yo.",
     },
     tech: ["Next.js", "TypeScript", "React", "Supabase", "Tailwind CSS"],
     features: {

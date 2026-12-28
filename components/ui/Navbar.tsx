@@ -20,8 +20,8 @@ export default function Navbar() {
 
   const navLinks = [
     { href: "#about", label: t("nav_about") },
-    { href: "#projects", label: t("nav_projects") },
     { href: "#stack", label: t("nav_stack") },
+    { href: "#projects", label: t("nav_projects") },
     { href: "#contact", label: t("nav_contact") },
   ];
 
@@ -52,7 +52,7 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 text-sm font-medium transition-colors duration-200 relative group"
+                className="text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 text-sm font-medium transition-colors duration-200 relative group"
               >
                 {link.label}
                 <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-gradient-to-r from-cyan-400 to-violet-500 group-hover:w-full transition-all duration-300" />
@@ -72,7 +72,7 @@ export default function Navbar() {
             <ThemeToggle theme={theme} toggle={toggleTheme} />
             <button
               onClick={() => setMenuOpen(!menuOpen)}
-              className="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors p-1"
+              className="text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors p-1"
               aria-label="Toggle menu"
             >
               {menuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -97,7 +97,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 text-sm font-medium transition-colors py-2.5 border-b border-slate-200/40 dark:border-slate-800/40 last:border-0"
+                  className="text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 text-sm font-medium transition-colors py-2.5 border-b border-slate-200/40 dark:border-slate-800/40 last:border-0"
                 >
                   {link.label}
                 </a>
@@ -120,7 +120,7 @@ function LangToggle({ lang, setLang }: { lang: Lang; setLang: (l: Lang) => void 
           className={`px-2.5 py-1 text-[11px] font-mono uppercase rounded-md transition-all duration-200 ${
             lang === l
               ? "bg-white dark:bg-slate-800 text-cyan-500 dark:text-cyan-400 shadow-sm"
-              : "text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
+              : "text-slate-600 dark:text-slate-500 hover:text-slate-900 dark:hover:text-slate-300"
           }`}
         >
           {l}
@@ -135,7 +135,7 @@ function ThemeToggle({ theme, toggle }: { theme: "dark" | "light"; toggle: () =>
     <button
       onClick={toggle}
       aria-label="Toggle theme"
-      className="p-2 rounded-lg border border-slate-200/80 dark:border-slate-800/70 bg-slate-100/60 dark:bg-slate-900/40 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-all duration-200"
+      className="p-2 rounded-lg border border-slate-200/80 dark:border-slate-800/70 bg-slate-100/60 dark:bg-slate-900/40 text-slate-700 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-all duration-200"
     >
       {theme === "dark" ? <Sun size={14} /> : <Moon size={14} />}
     </button>

@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 html {
+  scroll-padding-top: 3rem;
   scroll-behavior: smooth;
 }
 
@@ -39,8 +40,12 @@ body {
 
 /* ── Selection ───────────────────────────────────────── */
 ::selection {
-  background: rgba(34, 211, 238, 0.15);
-  color: #e2e8f0;
+  background: #0e7490;
+  color: #ffffff;
+}
+.dark ::selection {
+  background: rgba(34, 211, 238, 0.35);
+  color: #f8fafc;
 }
 
 /* ── Monochrome devicons — light mode default ────────── */

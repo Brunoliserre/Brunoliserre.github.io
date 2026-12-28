@@ -32,7 +32,7 @@ export default function Stack() {
   };
 
   return (
-    <section id="stack" className="relative py-32 bg-slate-50 dark:bg-[#09090f]">
+    <section id="stack" className="relative py-20 sm:py-32 bg-slate-50 dark:bg-[#09090f]">
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-slate-200 dark:via-slate-800 to-transparent" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -44,7 +44,7 @@ export default function Stack() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="flex items-center gap-3 mb-16"
         >
-          <span className="font-mono text-cyan-500 dark:text-cyan-400 text-sm select-none">03.</span>
+          <span className="font-mono text-cyan-500 dark:text-cyan-400 text-sm select-none">02.</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-slate-100">
             {t("stack_heading")}
           </h2>
@@ -67,7 +67,7 @@ export default function Stack() {
             >
               {/* Category label */}
               <div className="flex items-center gap-3 mb-6">
-                <span className="font-mono text-slate-400 dark:text-slate-600 text-xs uppercase tracking-[0.18em]">
+                <span className="font-mono text-slate-600 dark:text-slate-600 text-xs uppercase tracking-[0.18em]">
                   {translateCategory(category.category)}
                 </span>
                 <div className="flex-1 h-px bg-slate-200/80 dark:bg-slate-800/80" />
@@ -92,7 +92,7 @@ export default function Stack() {
                     <i
                       className={`${item.devicon} text-[1.75rem] leading-none group-hover:scale-110 transition-transform duration-200`}
                     />
-                    <span className="text-slate-400 dark:text-slate-500 text-[10px] font-medium text-center leading-tight group-hover:text-slate-600 dark:group-hover:text-slate-400 transition-colors">
+                    <span className="text-slate-600 dark:text-slate-500 text-[10px] font-medium text-center leading-tight group-hover:text-slate-600 dark:group-hover:text-slate-400 transition-colors">
                       {item.name}
                     </span>
                   </motion.div>

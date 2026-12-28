@@ -89,7 +89,7 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   aria-label={t(project.category === "freelance" ? "modal_production" : "modal_live")}
                   onClick={(e) => e.stopPropagation()}
-                  className="text-slate-400 dark:text-slate-500 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
+                  className="text-slate-600 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors"
                 >
                   <ExternalLink size={16} />
                 </a>
@@ -101,7 +101,7 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   aria-label="GitHub repo"
                   onClick={(e) => e.stopPropagation()}
-                  className="text-slate-400 dark:text-slate-500 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
+                  className="text-slate-600 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors"
                 >
                   <Github size={16} />
                 </a>
@@ -114,7 +114,7 @@ export default function Projects() {
             <h3 className="text-base font-semibold text-slate-900 dark:text-slate-100 group-hover:text-slate-950 dark:group-hover:text-white mb-2 transition-colors">
               {project.title}
             </h3>
-            <p className="text-slate-500 text-sm leading-relaxed line-clamp-3">
+            <p className="text-slate-700 dark:text-slate-500 text-sm leading-relaxed line-clamp-3">
               {project.description[lang]}
             </p>
           </div>
@@ -137,7 +137,7 @@ export default function Projects() {
           <div className="border-t border-slate-200/60 dark:border-slate-800/60 pt-4">
             <button
               onClick={() => setSelected(project)}
-              className="flex items-center gap-1.5 text-xs text-slate-400 dark:text-slate-500 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors group/btn"
+              className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors group/btn"
             >
               <span>{t("projects_view_details")}</span>
               <ArrowRight
@@ -153,7 +153,7 @@ export default function Projects() {
 
   return (
     <>
-      <section id="projects" className="relative py-32 bg-slate-50 dark:bg-[#09090f]">
+      <section id="projects" className="relative py-20 sm:py-32 bg-slate-50 dark:bg-[#09090f]">
         <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-slate-200 dark:via-slate-800 to-transparent" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -165,7 +165,7 @@ export default function Projects() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="flex items-center gap-3 mb-16"
           >
-            <span className="font-mono text-cyan-500 dark:text-cyan-400 text-sm select-none">02.</span>
+            <span className="font-mono text-cyan-500 dark:text-cyan-400 text-sm select-none">03.</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-slate-100">
               {t("projects_heading")}
             </h2>
@@ -176,7 +176,7 @@ export default function Projects() {
             <div key={group.key} className="mb-14 last:mb-0">
               {/* Group label */}
               <div className="flex items-center gap-3 mb-6">
-                <span className="font-mono text-slate-400 dark:text-slate-600 text-xs uppercase tracking-[0.18em]">
+                <span className="font-mono text-slate-600 dark:text-slate-600 text-xs uppercase tracking-[0.18em]">
                   {group.label}
                 </span>
                 <div className="flex-1 h-px bg-slate-200/80 dark:bg-slate-800/80" />

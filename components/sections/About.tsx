@@ -47,7 +47,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="relative py-32 bg-slate-50 dark:bg-[#09090f]">
+    <section id="about" className="relative py-20 sm:py-32 bg-slate-50 dark:bg-[#09090f]">
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-slate-200 dark:via-slate-800 to-transparent" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -81,14 +81,14 @@ export default function About() {
               </span>
               {t("about_p1b")}
             </p>
-            <p className="text-slate-500 dark:text-slate-400 leading-relaxed">
+            <p className="text-slate-700 dark:text-slate-400 leading-relaxed">
               {t("about_p2_prefix")}
               <span className="text-slate-800 dark:text-slate-200 font-medium">
                 {t("about_p2_uni")}
               </span>
               {t("about_p2_suffix")}
             </p>
-            <p className="text-slate-500 dark:text-slate-400 leading-relaxed">
+            <p className="text-slate-700 dark:text-slate-400 leading-relaxed">
               {t("about_p3")}
             </p>
           </motion.div>
@@ -113,9 +113,9 @@ export default function About() {
                 </div>
                 <div className="min-w-0">
                   <p className="text-slate-800 dark:text-slate-200 font-medium text-sm">{title}</p>
-                  <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5 leading-snug">{sub}</p>
+                  <p className="text-slate-700 dark:text-slate-400 text-sm mt-0.5 leading-snug">{sub}</p>
                   {detail && (
-                    <p className="text-slate-400 dark:text-slate-600 text-xs mt-1">{detail}</p>
+                    <p className="text-slate-600 dark:text-slate-600 text-xs mt-1">{detail}</p>
                   )}
                 </div>
               </div>

@@ -29,7 +29,7 @@ export default function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer id="contact" className="relative py-20 bg-slate-50 dark:bg-[#09090f]">
+    <footer id="contact" className="relative py-16 sm:py-20 bg-slate-50 dark:bg-[#09090f]">
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-slate-200 dark:via-slate-800 to-transparent" />
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_50%_100%,rgba(34,211,238,0.04),transparent)] pointer-events-none" />
@@ -47,7 +47,7 @@ export default function Footer() {
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-slate-100 mb-4">
             {t("footer_heading")}
           </h2>
-          <p className="text-slate-500 text-base max-w-sm mx-auto mb-10 leading-relaxed">
+          <p className="text-slate-700 dark:text-slate-500 text-base max-w-lg mx-auto mb-10 leading-relaxed text-balance">
             {t("footer_sub")}
           </p>
 
@@ -74,7 +74,7 @@ export default function Footer() {
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
                 aria-label={label}
-                className="group p-3.5 rounded-2xl bg-white/60 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 text-slate-500 hover:text-slate-900 dark:hover:text-white hover:border-slate-300 dark:hover:border-slate-700 transition-all duration-200 hover:scale-105 shadow-sm dark:shadow-none"
+                className="group p-3.5 rounded-2xl bg-white/60 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 text-slate-700 dark:text-slate-500 hover:text-slate-900 dark:hover:text-white hover:border-slate-300 dark:hover:border-slate-700 transition-all duration-200 hover:scale-105 shadow-sm dark:shadow-none"
               >
                 <Icon
                   size={19}
@@ -86,10 +86,7 @@ export default function Footer() {
 
           {/* Bottom */}
           <div className="border-t border-slate-200/50 dark:border-slate-800/50 pt-8">
-            <p className="text-slate-400 dark:text-slate-700 text-xs font-mono">
-              {t("footer_built")}
-            </p>
-            <p className="text-slate-300 dark:text-slate-800 text-xs mt-1.5">
+            <p className="text-slate-600 dark:text-slate-600 text-xs">
               {t("footer_rights")}
             </p>
           </div>

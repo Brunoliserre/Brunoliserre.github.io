@@ -34,7 +34,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-32"
     >
       {/* Base background */}
       <div className="absolute inset-0 bg-slate-50 dark:bg-[#09090f]" />
@@ -85,7 +85,7 @@ export default function Hero() {
           {/* Greeting */}
           <motion.p
             variants={item}
-            className="font-mono text-slate-400 dark:text-slate-500 text-base mb-2 tracking-wider"
+            className="font-mono text-slate-600 dark:text-slate-500 text-base mb-2 tracking-wider"
           >
             {t("hero_greeting")}
           </motion.p>
@@ -93,23 +93,25 @@ export default function Hero() {
           {/* Name */}
           <motion.h1
             variants={item}
-            className="text-[5.5rem] sm:text-[7rem] lg:text-[9rem] font-black leading-[0.9] mb-6 bg-gradient-to-br from-slate-900 via-cyan-600 to-violet-500 dark:from-white dark:via-cyan-200 dark:to-violet-400 bg-clip-text text-transparent"
+            className="text-[4.5rem] sm:text-[6.5rem] lg:text-[8.5rem] font-black leading-[0.9] mb-6 bg-gradient-to-br from-slate-900 via-cyan-600 to-violet-500 dark:from-white dark:via-cyan-200 dark:to-violet-400 bg-clip-text text-transparent"
           >
-            Bruno.
+            Bruno
+            <br />
+            Liserre
           </motion.h1>
 
           {/* Title */}
           <motion.h2
             variants={item}
-            className="text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-600 dark:text-slate-300 mb-5 tracking-tight"
+            className="text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-800 dark:text-slate-300 mb-5 tracking-tight"
           >
-            Full Stack Developer
+            Full Stack Software Developer
           </motion.h2>
 
           {/* Tagline */}
           <motion.p
             variants={item}
-            className="text-slate-500 dark:text-slate-400 text-base sm:text-lg max-w-2xl mx-auto mb-12 leading-relaxed text-balance"
+            className="text-slate-700 dark:text-slate-400 text-base sm:text-lg max-w-2xl mx-auto mb-12 leading-relaxed text-balance"
           >
             {t("hero_tagline")}
           </motion.p>
@@ -145,7 +147,7 @@ export default function Hero() {
                 {...(external
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
-                className="group flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-900/80 hover:bg-slate-100/80 dark:hover:bg-slate-800/80 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border border-slate-200/80 dark:border-slate-800/80 hover:border-slate-300 dark:hover:border-slate-700 transition-all duration-200 text-sm font-medium shadow-sm dark:shadow-none"
+                className="group flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-900/80 hover:bg-slate-100/80 dark:hover:bg-slate-800/80 text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border border-slate-200/80 dark:border-slate-800/80 hover:border-slate-300 dark:hover:border-slate-700 transition-all duration-200 text-sm font-medium shadow-sm dark:shadow-none"
               >
                 <Icon
                   size={15}
@@ -177,14 +179,14 @@ export default function Hero() {
         transition={{ delay: 2.2 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="font-mono text-slate-400 dark:text-slate-600 text-[10px] tracking-[0.2em] uppercase">
+        <span className="font-mono text-slate-600 dark:text-slate-600 text-[10px] tracking-[0.2em] uppercase">
           {t("hero_scroll")}
         </span>
         <motion.div
           animate={{ y: [0, 5, 0] }}
           transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
         >
-          <ArrowDown size={14} className="text-slate-400 dark:text-slate-600" />
+          <ArrowDown size={14} className="text-slate-600 dark:text-slate-600" />
         </motion.div>
       </motion.div>
     </section>

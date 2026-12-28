@@ -11,8 +11,8 @@ export default function Home() {
       <Navbar />
       <Hero />
       <About />
-      <Projects />
       <Stack />
+      <Projects />
       <Footer />
     </main>
   );

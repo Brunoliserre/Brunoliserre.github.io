@@ -11,16 +11,16 @@ const translations: Record<Lang, Record<string, string>> = {
     nav_stack: "Stack",
     nav_contact: "Contacto",
 
-    hero_available: "Disponible para oportunidades",
+    hero_available: "Open to work",
     hero_greeting: "Hola, soy",
-    hero_tagline: "Desarrollador fullstack con experiencia freelance en sitios web y portales de gestión. Estudio Ingeniería en Sistemas en la UTN.",
+    hero_tagline: "Desarrollador de Software Fullstack con experiencia freelance en sitios web y portales de gestión. Estudiante avanzado de Ingeniería en Sistemas en la UTN.",
     hero_download_cv: "Descargar CV",
     hero_scroll: "scroll",
 
     about_heading: "Sobre mí",
-    about_p1a: "Soy desarrollador fullstack. Como freelance hice",
+    about_p1a: "Soy Desarrollador de Software Fullstack. Como freelance desarrollé y mantengo en producción",
     about_p1_hl: "el sitio y la gestión de membresías del Grupo Argentino de Bioestadística (GAB), y el portal de gestión de la Sociedad Argentina de Genética (SAG)",
-    about_p1b: ", con Next.js, TypeScript y Supabase.",
+    about_p1b: ". Son sistemas productivos, con unos 100 usuarios en GAB y unos 250 en SAG, a los que les doy mantenimiento y soporte continuo. Stack: Next.js, TypeScript y Supabase.",
     about_p2_prefix: "Estoy por empezar 4to año de Ingeniería en Sistemas en la ",
     about_p2_uni: "UTN",
     about_p2_suffix: " (FRBA). Ahí desarrollé en equipo DonaTrack, con Java y Spring Boot, y Código a Voluntad, con React y Node.js.",
@@ -54,9 +54,8 @@ const translations: Record<Lang, Record<string, string>> = {
 
     footer_label: "04. Contacto",
     footer_heading: "Trabajemos juntos",
-    footer_sub: "¿Tenés un proyecto en mente o querés charlar? Siempre estoy abierto a conversaciones interesantes y nuevas oportunidades.",
+    footer_sub: "Busco mi primer puesto como desarrollador fullstack en relación de dependencia. También tomo proyectos freelance puntuales. Escribime y te respondo a la brevedad.",
     footer_cta: "Escribime un email",
-    footer_built: "Construido con Next.js, TypeScript & Tailwind CSS",
     footer_rights: "© 2026 Bruno Liserre",
   },
   en: {
@@ -65,16 +64,16 @@ const translations: Record<Lang, Record<string, string>> = {
     nav_stack: "Stack",
     nav_contact: "Contact",
 
-    hero_available: "Available for opportunities",
+    hero_available: "Open to work",
     hero_greeting: "Hey, I'm",
-    hero_tagline: "Full stack developer with freelance experience building websites and management portals. Systems Engineering student at UTN.",
+    hero_tagline: "Full Stack Software Developer with freelance experience building websites and management portals. Advanced Systems Engineering student at UTN.",
     hero_download_cv: "Download CV",
     hero_scroll: "scroll",
 
     about_heading: "About me",
-    about_p1a: "I'm a full stack developer. As a freelancer I built",
+    about_p1a: "I'm a Full Stack Software Developer. As a freelancer I built and maintain in production",
     about_p1_hl: "the website and membership management system for the Grupo Argentino de Bioestadística (GAB), and the management portal for the Sociedad Argentina de Genética (SAG)",
-    about_p1b: ", with Next.js, TypeScript and Supabase.",
+    about_p1b: ". These are live production systems, with about 100 users at GAB and about 250 at SAG, and I provide ongoing maintenance and support. Stack: Next.js, TypeScript and Supabase.",
     about_p2_prefix: "I'm about to start my fourth year of Systems Engineering at ",
     about_p2_uni: "UTN",
     about_p2_suffix: " (FRBA), where I worked in teams on DonaTrack, built with Java and Spring Boot, and Código a Voluntad, built with React and Node.js.",
@@ -108,9 +107,8 @@ const translations: Record<Lang, Record<string, string>> = {
 
     footer_label: "04. Contact",
     footer_heading: "Let's work together",
-    footer_sub: "Have a project in mind or want to chat? I'm always open to interesting conversations and new opportunities.",
+    footer_sub: "I'm looking for my first full-time role as a full stack developer. I also take on select freelance projects. Drop me a line.",
     footer_cta: "Send me an email",
-    footer_built: "Built with Next.js, TypeScript & Tailwind CSS",
     footer_rights: "© 2026 Bruno Liserre",
   },
 };
