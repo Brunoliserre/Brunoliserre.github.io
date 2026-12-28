@@ -111,7 +111,7 @@ export default function Hero() {
             variants={item}
             className="text-slate-500 dark:text-slate-500 text-base sm:text-lg max-w-md mx-auto mb-12 leading-relaxed"
           >
-            {t("hero_tagline1")}
+            {t("hero_tagline1")}{" "}
             <br className="hidden sm:block" />
             {t("hero_tagline2")}
           </motion.p>

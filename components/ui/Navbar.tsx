@@ -43,7 +43,7 @@ export default function Navbar() {
             href="#hero"
             className="text-lg font-bold bg-gradient-to-r from-cyan-400 to-violet-500 bg-clip-text text-transparent tracking-tight"
           >
-            bruno.dev
+            Bruno Liserre
           </a>
 
           {/* Desktop: links + toggles */}
