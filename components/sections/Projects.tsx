@@ -34,11 +34,13 @@ export default function Projects() {
       key: "freelance",
       label: t("projects_group_freelance"),
       items: projects.filter((p) => p.category === "freelance"),
+      gridClass: "sm:grid-cols-2 lg:grid-cols-3",
     },
     {
       key: "academic",
       label: t("projects_group_academic"),
       items: projects.filter((p) => p.category === "academic"),
+      gridClass: "sm:grid-cols-2",
     },
   ];
 
@@ -51,7 +53,7 @@ export default function Projects() {
         variants={cardVariants}
         whileHover={{ y: -5 }}
         transition={{ duration: 0.2 }}
-        className={`${project.featured ? "sm:col-span-2 lg:col-span-3 " : ""}group relative flex flex-col rounded-2xl bg-white/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800/70 hover:border-slate-300/80 dark:hover:border-slate-700/80 hover:bg-white dark:hover:bg-slate-900/80 transition-colors duration-300 overflow-hidden shadow-sm dark:shadow-none`}
+        className="group relative flex flex-col rounded-2xl bg-white/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800/70 hover:border-slate-300/80 dark:hover:border-slate-700/80 hover:bg-white dark:hover:bg-slate-900/80 transition-colors duration-300 overflow-hidden shadow-sm dark:shadow-none"
       >
         {/* Hover top accent line */}
         <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-cyan-500/0 to-transparent group-hover:via-cyan-500/40 transition-all duration-500 z-10" />
@@ -188,7 +190,7 @@ export default function Projects() {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "-80px" }}
-                className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"
+                className={`grid ${group.gridClass} gap-5`}
               >
                 {group.items.map(renderCard)}
               </motion.div>

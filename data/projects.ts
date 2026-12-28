@@ -2,8 +2,6 @@ export interface Project {
   title: string;
   /** "freelance": paid client work. "academic": university projects. */
   category: "freelance" | "academic";
-  /** Spans the full row of its group. */
-  featured?: boolean;
   description: { en: string; es: string };
   tech: string[];
   features?: { en: string[]; es: string[] };
@@ -67,7 +65,6 @@ export const projects: Project[] = [
   {
     title: "DonaTrack",
     category: "academic",
-    featured: true,
     description: {
       en: "Platform that manages donations end to end, from the moment someone donates an item until the receiving organization confirms it arrived. It matches each donation to the most compatible need, plans delivery routes and shows the truck on a map. Five Spring Boot microservices that talk over HTTP. Year-long Systems Design project at UTN FRBA (2026), built by a team of six. The features listed are the parts I built.",
       es: "Plataforma que gestiona donaciones de punta a punta, desde que una persona dona un bien hasta que la entidad beneficiaria confirma que lo recibió. Asigna cada donación a la necesidad más compatible, planifica las rutas de reparto y muestra el camión en un mapa. Cinco microservicios con Spring Boot que se comunican por HTTP. Trabajo práctico anual de Diseño de Sistemas (UTN FRBA, 2026) en un equipo de seis. Las características de la lista son las partes que hice yo.",
