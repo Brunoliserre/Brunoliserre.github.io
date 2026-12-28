@@ -13,8 +13,7 @@ const translations: Record<Lang, Record<string, string>> = {
 
     hero_available: "Disponible para oportunidades",
     hero_greeting: "Hola, soy",
-    hero_tagline1: "Desarrollador fullstack con experiencia freelance en sitios web y portales de gestión.",
-    hero_tagline2: "Estudiante de Ingeniería en Sistemas en la UTN, en busca de mi primer puesto como desarrollador en relación de dependencia.",
+    hero_tagline: "Desarrollador fullstack con experiencia freelance en sitios web y portales de gestión. Estudio Ingeniería en Sistemas en la UTN.",
     hero_download_cv: "Descargar CV",
     hero_scroll: "scroll",
 
@@ -68,8 +67,7 @@ const translations: Record<Lang, Record<string, string>> = {
 
     hero_available: "Available for opportunities",
     hero_greeting: "Hey, I'm",
-    hero_tagline1: "Full stack developer with freelance experience building websites and management portals.",
-    hero_tagline2: "Systems Engineering student at UTN, looking for my first in-house developer role.",
+    hero_tagline: "Full stack developer with freelance experience building websites and management portals. Systems Engineering student at UTN.",
     hero_download_cv: "Download CV",
     hero_scroll: "scroll",
 
