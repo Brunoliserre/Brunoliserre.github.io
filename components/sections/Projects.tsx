@@ -34,13 +34,11 @@ export default function Projects() {
       key: "freelance",
       label: t("projects_group_freelance"),
       items: projects.filter((p) => p.category === "freelance"),
-      gridClass: "grid-cols-1",
     },
     {
       key: "academic",
       label: t("projects_group_academic"),
       items: projects.filter((p) => p.category === "academic"),
-      gridClass: "sm:grid-cols-2",
     },
   ];
 
@@ -190,7 +188,7 @@ export default function Projects() {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "-80px" }}
-                className={`grid ${group.gridClass} gap-5`}
+                className="grid sm:grid-cols-2 gap-5"
               >
                 {group.items.map(renderCard)}
               </motion.div>
