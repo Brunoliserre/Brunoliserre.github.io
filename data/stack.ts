@@ -22,7 +22,7 @@ export const stackData: StackCategory[] = [
     category: "Backend",
     items: [
       { name: "Node.js", devicon: "devicon-nodejs-plain colored" },
-      { name: "Fastify", devicon: "devicon-fastify-plain" },
+      { name: "Express", devicon: "devicon-express-original" },
       { name: "Spring Boot", devicon: "devicon-spring-plain colored" },
       { name: "Java", devicon: "devicon-java-plain colored" },
     ],
@@ -32,6 +32,7 @@ export const stackData: StackCategory[] = [
     items: [
       { name: "PostgreSQL", devicon: "devicon-postgresql-plain colored" },
       { name: "Supabase", devicon: "devicon-supabase-plain colored" },
+      { name: "MongoDB", devicon: "devicon-mongodb-plain colored" },
     ],
   },
   {
@@ -39,7 +40,6 @@ export const stackData: StackCategory[] = [
     items: [
       { name: "Git", devicon: "devicon-git-plain colored" },
       { name: "Docker", devicon: "devicon-docker-plain colored" },
-      { name: "Prisma", devicon: "devicon-prisma-original" },
     ],
   },
 ];

@@ -46,17 +46,13 @@ body {
 /* ── Monochrome devicons — light mode default ────────── */
 .devicon-nextjs-plain,
 .devicon-nextjs-original,
-.devicon-fastify-plain,
-.devicon-prisma-original,
-.devicon-prisma-plain {
+.devicon-express-original {
   color: #334155 !important;
 }
 
 /* ── Monochrome devicons — dark mode override ────────── */
 .dark .devicon-nextjs-plain,
 .dark .devicon-nextjs-original,
-.dark .devicon-fastify-plain,
-.dark .devicon-prisma-original,
-.dark .devicon-prisma-plain {
+.dark .devicon-express-original {
   color: #cbd5e1 !important;
 }
