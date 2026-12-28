@@ -34,7 +34,7 @@ export default function Projects() {
       key: "freelance",
       label: t("projects_group_freelance"),
       items: projects.filter((p) => p.category === "freelance"),
-      gridClass: "sm:grid-cols-2 lg:grid-cols-3",
+      gridClass: "grid-cols-1",
     },
     {
       key: "academic",
