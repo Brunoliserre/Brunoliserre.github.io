@@ -92,6 +92,7 @@ export const projects: Project[] = [
       ],
     },
     repoUrl: "https://github.com/Brunoliserre/donatrack",
+    youtubeId: "NnE8Jq44NNs",
   },
   {
     title: "Código a Voluntad",

@@ -31,6 +31,7 @@ export const stackData: StackCategory[] = [
     category: "Database",
     items: [
       { name: "PostgreSQL", devicon: "devicon-postgresql-plain colored" },
+      { name: "MySQL", devicon: "devicon-mysql-original colored" },
       { name: "Supabase", devicon: "devicon-supabase-plain colored" },
       { name: "MongoDB", devicon: "devicon-mongodb-plain colored" },
     ],
