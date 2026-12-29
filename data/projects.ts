@@ -78,6 +78,35 @@ export const projects: Project[] = [
     youtubeId: "jN0gU64Kmvg",
   },
   {
+    title: "Cristal Motta",
+    category: "freelance",
+    description: {
+      en: "Website for an independent lawyer in Buenos Aires. Freelance project, live on its own domain: a static site with a contact form, WhatsApp access, a privacy policy and local SEO, built with Astro and hosted on Cloudflare.",
+      es: "Sitio web para una abogada independiente de Buenos Aires. Trabajo freelance, publicado en su propio dominio: un sitio estático con formulario de contacto, acceso por WhatsApp, política de privacidad y SEO local, hecho con Astro y alojado en Cloudflare.",
+    },
+    tech: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Workers"],
+    features: {
+      en: [
+        "Responsive design following the client's brand identity",
+        "Contact form with validation, spam protection and consent checkbox",
+        "Privacy policy page under Argentina's data protection law",
+        "Local SEO: structured data, sitemap and social previews",
+        "Keyboard accessibility and AA contrast",
+        "Texts and contact details kept apart from the design, so they're easy to update",
+      ],
+      es: [
+        "Diseño adaptable a celular según la identidad visual de la clienta",
+        "Formulario de contacto con validación, protección contra spam y casilla de consentimiento",
+        "Página de política de privacidad según la Ley 25.326",
+        "SEO local: datos estructurados, sitemap y vista previa al compartir",
+        "Accesibilidad con teclado y contraste AA",
+        "Textos y datos separados del diseño, para cambiarlos fácil",
+      ],
+    },
+    images: ["/projects/cristal-motta/inicio.png", "/projects/cristal-motta/servicios.png"],
+    liveUrl: "https://cristalmotta.com.ar",
+  },
+  {
     title: "DonaTrack",
     category: "academic",
     description: {
@@ -148,6 +177,8 @@ export const techStyles: Record<string, string> = {
   "Spring Security": "bg-lime-600/10 text-lime-300 border-lime-600/25",
   "MySQL": "bg-blue-600/10 text-blue-300 border-blue-600/25",
   "Docker": "bg-sky-400/10 text-sky-300 border-sky-400/25",
+  "Astro": "bg-purple-500/10 text-purple-400 border-purple-500/25",
+  "Cloudflare Workers": "bg-amber-500/10 text-amber-400 border-amber-500/25",
 };
 
 export const fallbackTechStyle = "bg-slate-700/40 text-slate-400 border-slate-600/40";
